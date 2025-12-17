@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HttpController", "HttpController\HttpController.csproj", "{4F1EC339-616F-63AD-B40D-F4F8E8AE8E8A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4F1EC339-616F-63AD-B40D-F4F8E8AE8E8A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4F1EC339-616F-63AD-B40D-F4F8E8AE8E8A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4F1EC339-616F-63AD-B40D-F4F8E8AE8E8A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4F1EC339-616F-63AD-B40D-F4F8E8AE8E8A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {20CB9503-BF9C-4987-B8E7-96959FCE1A7A}
+	EndGlobalSection
+EndGlobal
